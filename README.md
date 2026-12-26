@@ -44,4 +44,4 @@ Also building AI tools and experiments — product blueprint studio, smart onboa
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:7B2FF7,50:DD2476,100:FF512F&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,50:DD2476,100:FF512F&height=110&section=footer" width="100%"/>
