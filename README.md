@@ -30,8 +30,7 @@ Also building AI tools and experiments — product blueprint studio, smart onboa
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=skup-sci&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=skup-sci&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=skup-sci&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
 
 <img src="https://streak-stats.demolab.com?user=skup-sci&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
