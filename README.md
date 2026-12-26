@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Shashank%20Upadhyay&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MS%20Engineer%20Core%20%40%20Nokia%20%7C%20Building%20PayPing&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:FF512F,50:DD2476,100:7B2FF7&height=220&section=header&text=Shashank%20Upadhyay&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=42&desc=MS%20Engineer%20Core%20%40%20Nokia%20%7C%20Building%20PayPing&descAlignY=62&descSize=17" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2C9CDB&center=true&vCenter=true&width=640&lines=Building+PayPing+%F0%9F%87%AE%F0%9F%87%B3;Udhaar+tracking+%2B+polite+reminders;Linux+%E2%80%A2+Docker+%E2%80%A2+Kubernetes+%E2%80%A2+AWS;Learning+DevOps+in+public" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=DD2476&center=true&vCenter=true&width=640&lines=Building+PayPing+%F0%9F%87%AE%F0%9F%87%B3;Udhaar+tracking+%2B+polite+reminders;Linux+%E2%80%A2+Docker+%E2%80%A2+Kubernetes+%E2%80%A2+AWS;Learning+DevOps+in+public" alt="Typing SVG"/>
 
 </div>
 
@@ -30,7 +30,7 @@ Also building AI tools and experiments — product blueprint studio, smart onboa
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=skup-sci&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com?user=skup-sci&theme=radical&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
@@ -38,10 +38,10 @@ Also building AI tools and experiments — product blueprint studio, smart onboa
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-paypingapp.in-2c5364?style=for-the-badge&logo=googlechrome&logoColor=white)](https://paypingapp.in)
+[![Website](https://img.shields.io/badge/Website-paypingapp.in-FF512F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://paypingapp.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shashank%20Upadhyay-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shashank-upadhyay-921ab61a1)
 [![Instagram](https://img.shields.io/badge/Instagram-%40payping.app-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/payping.app)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:7B2FF7,50:DD2476,100:FF512F&height=110&section=footer" width="100%"/>
